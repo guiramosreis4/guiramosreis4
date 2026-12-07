@@ -3,7 +3,7 @@
 🎓 Student of Systems Analysis and Development (SAD)
 🎓 DIO.me student
 🎓 Santander Open Academy participant
-💻 Python Developer
+💻 Front-End Developer
 🚀 Constantly evolving in the world of technology
 
 ---
@@ -11,7 +11,7 @@
 ## 👨‍💻 About Me
 
 I am 28 years old and currently pursuing a degree in **Systems Analysis and Development**.  
-I possess both academic and practical knowledge in software development, and I am seeking an opportunity to work as a **Junior Developer**.
+I possess both academic and practical knowledge in software development, and I am seeking an opportunity to work as a **Front-End Junior Developer**.
 
 I am passionate about technology, problem-solving, and creating solutions through programming.
 
